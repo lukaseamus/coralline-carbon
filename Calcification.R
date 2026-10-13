@@ -77,7 +77,7 @@ Fig_S5 <- C_estimates %>%
                       guide = "none") +
     facet_grid(~ Species) +
     labs(x = expression("PAR (µmol photons m"^-2*" s"^-1*")"),
-         y = expression("G (µmol CaCO"[3]*" g"^-1*" h"^-1*")")) +
+         y = expression(italic("G")*" (µmol CaCO"[3]*" g"^-1*" h"^-1*")")) +
     coord_cartesian(xlim = c(0, 800), ylim = c(0, 40), 
                     expand = FALSE, clip = "off") +
     mytheme +
@@ -85,7 +85,7 @@ Fig_S5 <- C_estimates %>%
     
 Fig_S5 %>%
   ggsave(filename = "Fig_S5.pdf", path = "Figures",
-         width = 22, height = 10, unit = "cm", device = cairo_pdf)
+         width = 20, height = 8, unit = "cm", device = cairo_pdf)
 
 
 # 3. Calcification:photosynthesis ####
