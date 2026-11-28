@@ -1,0 +1,206 @@
+$S PC/LIMS V1
+$S Devices V1
+$S device PC Control V1
+P 3.0	S 2213520755
+$E
+$S device 841 Titrando V1
+P 5.841.0014	S 02102
+$S ADC1
+ADC 3.770.0110	S 08679
+$E
+$S MSB1
+$S 801
+S 06255	
+$E
+$E
+$S MSB4
+$S 800
+S 06203	
+$E
+$E
+$E
+$E
+$S Sample data V1
+261020_Standard		10.0	mL
+$E
+$S MPL V1
+$S Mode 1
+1	0.0	3.961	2.00000	0.0	25.0
+2	2.0	3.949	2.04000	1353.4	25.0
+3	4.0	3.832	2.09400	1781.1	25.0
+4	6.0	3.769	2.11000	816.4	25.0
+5	8.0	3.756	2.13000	444.7	25.0
+6	10.0	3.720	2.16300	942.9	25.0
+7	12.0	3.673	2.19800	1118.5	25.0
+8	14.0	3.612	2.22700	861.0	25.0
+9	16.0	3.589	2.24400	562.6	25.0
+10	18.0	3.566	2.26800	642.2	25.0
+11	20.0	3.541	2.29700	867.7	25.0
+12	22.0	3.514	2.33400	1063.5	25.0
+13	24.0	3.484	2.37100	1132.7	25.0
+14	26.0	3.457	2.38800	728.1	25.0
+15	28.0	3.442	2.40900	477.5	25.0
+16	30.0	3.424	2.43900	911.9	25.0
+17	32.0	3.403	2.46900	926.6	25.0
+18	34.0	3.385	2.49700	856.7	25.0
+19	36.0	3.367	2.52200	801.0	25.0
+20	38.0	3.349	2.54700	694.2	25.0
+21	40.0	3.330	2.57200	784.6	25.0
+22	42.0	3.316	2.59700	729.9	25.0
+23	44.0	3.306	2.62000	711.5	25.0
+24	46.0	3.290	2.64300	693.8	25.0
+25	48.0	3.281	2.66600	673.2	25.0
+26	50.0	3.262	2.68800	654.3	25.0
+27	52.0	3.257	2.70900	639.8	25.0
+28	54.0	3.248	2.73000	632.4	25.0
+29	56.0	3.236	2.75000	611.3	25.0
+30	58.0	3.224	2.77000	597.8	25.0
+31	60.0	3.219	2.79000	600.0	25.0
+32	62.0	3.207	2.80900	589.6	25.0
+33	64.0	3.197	2.82800	573.8	25.0
+34	66.0	3.196	2.84700	567.1	25.0
+35	68.0	3.186	2.86600	560.6	25.0
+36	70.0	3.181	2.88400	556.9	25.0
+37	72.0	3.174	2.90300	550.0	25.0
+38	74.0	3.154	2.92000	542.7	25.0
+39	76.0	3.157	2.93800	528.7	25.0
+40	78.0	3.151	2.95600	527.5	25.0
+41	80.0	3.144	2.97300	522.6	25.0
+42	82.0	3.137	2.99000	518.1	25.0
+43	84.0	3.134	3.00700	515.6	25.0
+44	86.0	3.127	3.02400	514.5	25.0
+45	88.0	3.120	3.04100	508.6	25.0
+46	90.0	3.117	3.05800	503.7	25.0
+47	92.0	3.107	3.07500	498.9	25.0
+48	94.0	3.099	3.09100	497.0	25.0
+49	96.0	3.095	3.10800	491.8	25.0
+50	98.0	3.092	3.12400	490.6	25.0
+51	100.0	3.086	3.14000	490.0	25.0
+52	102.0	3.082	3.15700	487.4	25.0
+53	104.0	3.077	3.17300	483.0	25.0
+54	106.0	3.072	3.18900	483.5	25.0
+55	108.0	3.065	3.20500	479.3	25.0
+56	110.0	3.061	3.22100	478.8	25.0
+57	112.0	3.057	3.23700	474.5	25.0
+58	114.0	3.049	3.25200	476.9	25.0
+59	116.0	3.046	3.26800	473.2	25.0
+60	118.0	3.042	3.28400	471.4	25.0
+61	120.0	3.037	3.30000	471.9	25.0
+62	122.0	3.031	3.31500	473.1	25.0
+63	124.0	3.029	3.33100	469.2	25.0
+64	126.0	3.022	3.34700	470.3	25.0
+65	128.0	3.019	3.36200	468.7	25.0
+66	130.0	3.014	3.37800	468.2	25.0
+67	132.0	3.009	3.39400	470.0	25.0
+68	134.0	3.006	3.40900	465.8	25.0
+69	136.0	2.999	3.41800	439.8	25.0
+70	138.0	2.997	3.42100	329.7	25.0
+71	140.0	2.998	3.42100	298.9	25.0
+72	142.0	2.998	3.42100	273.4	25.0
+73	144.0	2.997	3.42100	232.6	25.0
+74	146.0	2.997	3.42100	97.7	25.0
+75	148.0	2.997	3.42100	8.8	25.0
+76	148.7	2.997	3.42100	8.3	25.0
+$E
+$E
+$S DETERM V1
+$S Props V1.1
+Total_Alkalinity	modified	261020_Standard-20261020-155940	2026-10-20 15:59:40+08:00	original	Regular without errors	23609731_Luka	20																												
+$E
+$S Results V1
+$S Result 1C.R1 V1
+Initial pH	7.9054		0
+$E
+$S Result 1C.R2 V1
+AcidConc	0.0120	mol/L	0
+$E
+$E
+$S Mode 1 V1
+$S EP V1
+3.4210	2.997		148.7	25.0
+$E
+$S Cal V1
+$E
+$E
+$S Other Variables V1
+$S System V1
+394.0	20	8075	0			0		0
+$E
+$S Mode 1 V1.1
+0.01	0.01202470	3.4210	381.2	2.0000	7.905	25.0	3.961	25.0	232.4	2.997	25.0				6.713	99.2		76			Regular stop
+$E
+$S Statistic V1
+$E
+$S ComVar local V1
+$E
+$S Titrant V1
+$S Titrant1 V1
+Hydrochloric Acid	0.01202470	mol/L	0.01	mol/L		2024-07-19 10:37:14
+$E
+$E
+$S Sensor V1
+$S Sensor1 V1.1
+pH electrode	99.2	6.713	0.00	25.0	(manual)	2026-10-18 13:37:27+08:00	pH Calibration	23609731_Luka
+$E
+$E
+$E
+$S Calc Vars V1
+$S Calc1 V1
+$S R1 V1
+MIM	7.905	
+$E
+$S R2 V1
+CONC	0.01202470	
+$E
+$E
+$E
+$S Messages V1
+$E
+$E
+$S Methodproperties V1
+Total_Alkalinity	modified	hug164	2020-10-15 09:18:30+08:00	23609731_Luka	2025-01-29 17:14:36+08:00	ver. 7																												
+$E
+$S Method V1
+$S Methodoptions V1.1
+off	2	off	Identification 1	Identification 2	on	off	on	10.0	mL	off	0	9999999999	off	30 s	on	Alkalinity method puts out a pclims report to 
+card1.  A vba form in excel uses this lims
+report to calculate alkalinity. Standardise
+HCl titrant against 10ml of Na2CO3 (0.0025M)
+and titrate as for samples. Calc. [HCl] mole/L
+and enter this value in titrant concn in
+pc control / system.	on	off	Card 1		Identification 1	on	on	off	on	on		**************	on
+$E
+$S 01	SET pH	Set endpoint titration pH
+Titrando 1	off	30 s	150 s	2 mL	10 mL/min	10 s	60 s	3.00	optimal	2.000	10.00 mL/min	25.00 킠/min	drift	20 킠/min	10 s	off	optimal	2.000	10.00 mL/min	25.00 킠/min	drift	20 킠/min	10 s	auto	0 s	25.0 캜	2 s	100.000 mL	off	maximum	on	1	100.000 mL	1	pH electrode	off	4	Hydrochloric Acid	1	15	on	off	20 킠/min	off	0.0 킠/min	off	20.0000 mL	off	off
+$E
+$S 02	CALC	Calculation
+$S R1
+1	Initial pH	MIM	4		0	off	off	24	on	off	Round	off	0.0	9999999999	Display message	
+The following variable is used:
+
+EP1= Endpoint volume	
+Please consider the information 
+in the note under edit result.
+$E
+$S R2
+2	AcidConc	CONC	4	mol/L	1	off	off	24	on	off	Round	off	invalid	invalid	Display message	
+The following variable is used:
+
+EP1= Endpoint volume	
+Please consider the information 
+in the note under edit result.
+$E
+$E
+$S 03	REPORT	Report
+$S Reportoptions V1
+on each page	off	on
+$E
+$S Result report
+on	on	off	off	on	off	on	on	on	off
+$E
+$S Curve
+1	off	Time	Volume	blue	none	magenta	on	off	88 %	34 %
+$E
+$E
+$E
+$E
